@@ -1,0 +1,44 @@
+{
+  "name": "rhinestone-ss-size-chart",
+  "version": "1.0.0",
+  "description": "Zero-dependency rhinestone stone size chart and stone count estimator: SS-to-mm conversion, mm-to-SS lookup and rectangular area stone estimates.",
+  "license": "MIT",
+  "homepage": "https://chinarhinestone.com/heat-transfers/rhinestone-heat-transfers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/r1071135390-cyber/rhinestone-ss-size-chart.git"
+  },
+  "keywords": [
+    "rhinestone",
+    "ss size",
+    "ss16",
+    "hotfix",
+    "heat transfer",
+    "dance costume",
+    "cheer bow",
+    "stone size chart",
+    "rhinestone sizes",
+    "crystal"
+  ],
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=10"
+  }
+}
